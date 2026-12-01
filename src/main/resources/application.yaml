@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: SocksGateway
+  client:
+    producer:
+      url: ${PRODUCER_URL:127.0.0.1:5080/api/producer_service}
+    warehouse_history:
+      url: ${WAREHOUSE_HISTORY_URL:127.0.0.1:3080/api/warehouse_history}
+    socks:
+      url: ${SOCKS_URL:127.0.0.1:3000/api/socks}
+    warehouse:
+      url: ${WAREHOUSE_URL:127.0.0.1:3010/api/warehouse}
+    order:
+      url: ${ORDER_URL:127.0.0.1:2010/api/orders}
+
+server:
+  port: 8080
